@@ -1,0 +1,167 @@
+[
+ {
+  "applies_to_direction": "Both",
+  "default_gate_pass_type": "Vehicle Only",
+  "description": "A vehicle entering or leaving with no goods.",
+  "docstatus": 0,
+  "doctype": "Gate Pass Purpose",
+  "is_active": 1,
+  "modified": "2026-12-03 16:36:16.946497",
+  "name": "Vehicle Entry Only",
+  "purpose": "Vehicle Entry Only"
+ },
+ {
+  "applies_to_direction": "In",
+  "default_gate_pass_type": "Visitor",
+  "description": "A person visiting, with no goods.",
+  "docstatus": 0,
+  "doctype": "Gate Pass Purpose",
+  "is_active": 1,
+  "modified": "2026-12-03 16:36:16.970129",
+  "name": "Visitor or Vendor Visit",
+  "purpose": "Visitor or Vendor Visit"
+ },
+ {
+  "applies_to_direction": "Both",
+  "default_gate_pass_type": "Returnable Material",
+  "description": "A fixed asset moving out or back in.",
+  "docstatus": 0,
+  "doctype": "Gate Pass Purpose",
+  "is_active": 1,
+  "modified": "2026-12-03 16:36:16.978858",
+  "name": "Asset Movement",
+  "purpose": "Asset Movement"
+ },
+ {
+  "applies_to_direction": "Out",
+  "default_gate_pass_type": "Material",
+  "description": "Scrap or waste leaving the premises.",
+  "docstatus": 0,
+  "doctype": "Gate Pass Purpose",
+  "is_active": 1,
+  "modified": "2026-12-03 16:36:16.990544",
+  "name": "Scrap Disposal",
+  "purpose": "Scrap Disposal"
+ },
+ {
+  "applies_to_direction": "Out",
+  "default_gate_pass_type": "Returnable Material",
+  "description": "Tooling lent out and expected back.",
+  "docstatus": 0,
+  "doctype": "Gate Pass Purpose",
+  "is_active": 1,
+  "modified": "2026-12-03 16:36:16.999870",
+  "name": "Tools, Dies and Cylinders on Loan",
+  "purpose": "Tools, Dies and Cylinders on Loan"
+ },
+ {
+  "applies_to_direction": "In",
+  "default_gate_pass_type": "Returnable Material",
+  "description": "Equipment coming back from repair.",
+  "docstatus": 0,
+  "doctype": "Gate Pass Purpose",
+  "is_active": 1,
+  "modified": "2026-12-03 16:36:17.009469",
+  "name": "Returned After Repair",
+  "purpose": "Returned After Repair"
+ },
+ {
+  "applies_to_direction": "Out",
+  "default_gate_pass_type": "Returnable Material",
+  "description": "Equipment going out for repair, expected back.",
+  "docstatus": 0,
+  "doctype": "Gate Pass Purpose",
+  "is_active": 1,
+  "modified": "2026-12-03 16:36:17.018056",
+  "name": "Repair and Maintenance",
+  "purpose": "Repair and Maintenance"
+ },
+ {
+  "applies_to_direction": "Out",
+  "default_gate_pass_type": "Non-Stock",
+  "description": "Samples that are not part of a sale.",
+  "docstatus": 0,
+  "doctype": "Gate Pass Purpose",
+  "is_active": 1,
+  "modified": "2026-12-03 16:36:17.026316",
+  "name": "Sample Dispatch",
+  "purpose": "Sample Dispatch"
+ },
+ {
+  "applies_to_direction": "Out",
+  "default_gate_pass_type": "Material",
+  "description": "Goods being returned to a supplier.",
+  "docstatus": 0,
+  "doctype": "Gate Pass Purpose",
+  "is_active": 1,
+  "modified": "2026-12-03 16:36:17.033207",
+  "name": "Supplier Return",
+  "purpose": "Supplier Return"
+ },
+ {
+  "applies_to_direction": "In",
+  "default_gate_pass_type": "Material",
+  "description": "Goods a customer is sending back.",
+  "docstatus": 0,
+  "doctype": "Gate Pass Purpose",
+  "is_active": 1,
+  "modified": "2026-12-03 16:36:17.039339",
+  "name": "Customer Return",
+  "purpose": "Customer Return"
+ },
+ {
+  "applies_to_direction": "Both",
+  "default_gate_pass_type": "Material",
+  "description": "Movement between sites or warehouses.",
+  "docstatus": 0,
+  "doctype": "Gate Pass Purpose",
+  "is_active": 1,
+  "modified": "2026-12-03 16:36:17.044733",
+  "name": "Stock Transfer",
+  "purpose": "Stock Transfer"
+ },
+ {
+  "applies_to_direction": "In",
+  "default_gate_pass_type": "Material",
+  "description": "Processed goods coming back from a subcontractor.",
+  "docstatus": 0,
+  "doctype": "Gate Pass Purpose",
+  "is_active": 1,
+  "modified": "2026-12-03 16:36:17.049691",
+  "name": "Job Work - Receive Back",
+  "purpose": "Job Work - Receive Back"
+ },
+ {
+  "applies_to_direction": "Out",
+  "default_gate_pass_type": "Material",
+  "description": "Raw material sent out for processing.",
+  "docstatus": 0,
+  "doctype": "Gate Pass Purpose",
+  "is_active": 1,
+  "modified": "2026-12-03 16:36:17.055825",
+  "name": "Job Work - Send to Subcontractor",
+  "purpose": "Job Work - Send to Subcontractor"
+ },
+ {
+  "applies_to_direction": "In",
+  "default_gate_pass_type": "Material",
+  "description": "Goods arriving against a purchase order.",
+  "docstatus": 0,
+  "doctype": "Gate Pass Purpose",
+  "is_active": 1,
+  "modified": "2026-12-03 16:36:17.066354",
+  "name": "Purchase Delivery",
+  "purpose": "Purchase Delivery"
+ },
+ {
+  "applies_to_direction": "Out",
+  "default_gate_pass_type": "Material",
+  "description": "Goods leaving against a delivery note or sales invoice.",
+  "docstatus": 0,
+  "doctype": "Gate Pass Purpose",
+  "is_active": 1,
+  "modified": "2026-12-03 16:36:17.061138",
+  "name": "Sales Dispatch",
+  "purpose": "Sales Dispatch"
+ }
+]

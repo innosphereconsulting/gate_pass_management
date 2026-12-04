@@ -277,3 +277,62 @@ app_license = "mit"
 # List of apps whose translatable strings should be excluded from this app's translations.
 # ignore_translatable_strings_from = []
 
+
+# Gate Pass form
+app_include_js = "/assets/gate_pass_management/js/gate_pass_utils.js"
+app_include_css = "gate_pass_management.bundle.css"
+doctype_js = {
+	"Gate Pass": "public/js/gate_pass.js",
+	"Delivery Note": "public/js/view_gate_pass.js",
+	"Stock Entry": "public/js/view_gate_pass.js",
+	"Purchase Receipt": "public/js/view_gate_pass.js",
+	"Purchase Invoice": "public/js/view_gate_pass.js",
+}
+
+# Quantity limits, checked on the app's own Gate Pass only
+doc_events = {
+	"Gate Pass": {
+		"validate": "gate_pass_management.utils.quantity_limits.validate",
+		"before_submit": "gate_pass_management.utils.quantity_limits.before_submit",
+	},
+}
+
+permission_query_conditions = {
+	"Gate Pass": "gate_pass_management.utils.permissions.gate_pass_query_conditions",
+}
+has_permission = {
+	"Gate Pass": "gate_pass_management.utils.permissions.gate_pass_has_permission",
+}
+
+
+fixtures = [
+    {
+        "dt": "Role",
+        "filters": [["name", "in", [
+            "Gate Pass Operator",
+            "Gate Pass User",
+            "Gate Pass Manager",
+            "Gate Pass Auditor"
+        ]]]
+    },
+    {
+        "dt": "Gate Pass Purpose",
+        "filters": [["name", "in", [
+            "Purchase Delivery",
+            "Sales Dispatch",
+            "Job Work - Send to Subcontractor",
+            "Job Work - Receive Back",
+            "Stock Transfer",
+            "Customer Return",
+            "Supplier Return",
+            "Sample Dispatch",
+            "Repair and Maintenance",
+            "Returned After Repair",
+            "Tools, Dies and Cylinders on Loan",
+            "Scrap Disposal",
+            "Asset Movement",
+            "Visitor or Vendor Visit",
+            "Vehicle Entry Only"
+        ]]]
+    }
+]
